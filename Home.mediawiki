@@ -1,5 +1,5 @@
 {{#widget:Iframe
-|url=https://docs.google.com/a/globallogic.com/spreadsheets/d/1eI0mg3WXc3D4tc04bhGuBglgzXSzaA8ygonur_vVF3o/pubhtml?gid=1256657276&single=true
+|url=https://docs.google.com/a/globallogic.com/spreadsheets/d/1eI0mg3WXc3D4tc04bhGuBglgzXSzaA8ygonur_vVF3o/pub?gid=1256657276&single=true&output=pdf
 |width=410
 |height=342
 |border=0
